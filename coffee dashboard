@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8" />
+  <title>咖啡店实时经营数据看板</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f5f6fa;
+      margin: 0;
+      padding: 20px;
+    }
+    h1 {
+      text-align: center;
+    }
+    .dashboard {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+      margin-top: 20px;
+    }
+    .card {
+      background: #fff;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    }
+    .card h2 {
+      font-size: 14px;
+      color: #888;
+      margin-bottom: 10px;
+    }
+    .card .value {
+      font-size: 28px;
+      font-weight: bold;
+    }
+    .chart {
+      grid-column: span 4;
+    }
+  </style>
+</head>
+<body>
+
+<h1>☕ 公司咖啡店实时经营看板</h1>
+
+<div class="dashboard">
+  <div class="card">
+    <h2>今日销售额</h2>
+    <div class="value">¥3,420</div>
+  </div>
+  <div class="card">
+    <h2>今日销量</h2>
+    <div class="value">186 杯</div>
+  </div>
+  <div class="card">
+    <h2>客单价</h2>
+    <div class="value">¥18.4</div>
+  </div>
+  <div class="card">
+    <h2>员工订单占比</h2>
+    <div class="value">62%</div>
+  </div>
+
+  <div class="card">
+    <h2>高峰时段</h2>
+    <div class="value">09:00–10:00</div>
+  </div>
+  <div class="card">
+    <h2>复购率（7日）</h2>
+    <div class="value">48%</div>
+  </div>
+  <div class="card">
+    <h2>库存预警</h2>
+    <div class="value">牛奶 ⚠</div>
+  </div>
+  <div class="card">
+    <h2>满意度</h2>
+    <div class="value">⭐ 4.7</div>
+  </div>
+
+  <div class="card chart">
+    <h2>小时销量趋势（示意）</h2>
+    <div class="value">▇▇▇▇▇▇▇▇▇</div>
+  </div>
+</div>
+
+</body>
+</html>
